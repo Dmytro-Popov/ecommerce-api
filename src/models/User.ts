@@ -18,7 +18,7 @@ const userSchema = new Schema(
       transform: (doc, ret) => {
         normalize(doc, ret)
         const { password, ...user } = ret
-        return ret
+        return user
       },
     },
   },
